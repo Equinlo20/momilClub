@@ -1,0 +1,92 @@
+/* 1. IMPORTAR FUENTE MODERNA */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* 2. DEFINIR COLORES CORPORATIVOS (Paleta Club Momil) */
+:root {
+  --primary-color: #0d47a1; /* Azul Profundo (Confianza) */
+  --secondary-color: #ffca28; /* Dorado (Victoria) */
+  --accent-color: #e31c25; /* Rojo (Pasión/Acción) */
+  --dark-bg: #1a1a2e;
+  --light-bg: #f8f9fa;
+  --text-dark: #333;
+  --text-light: #fff;
+  --shadow-card: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+/* 3. ESTILOS GLOBALES */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--light-bg);
+  color: var(--text-dark);
+}
+
+/* Mejora de Tarjetas (Cards) */
+.card {
+  border: none;
+  border-radius: 15px; /* Bordes redondeados */
+  box-shadow: var(--shadow-card);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Efecto de flotar al pasar el mouse */
+}
+
+.card-header {
+  border-radius: 15px 15px 0 0 !important;
+  font-weight: 600;
+}
+
+/* Mejora de Botones */
+.btn {
+  border-radius: 30px; /* Botones redondos modernos */
+  padding: 8px 20px;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: #08347a;
+  box-shadow: 0 5px 15px rgba(13, 71, 161, 0.4);
+}
+
+/* Estilo para el Sidebar */
+.bg-dark {
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%) !important;
+}
+
+/* Estilo para Inputs y Selects (Más limpios) */
+.form-control, .form-select {
+  border-radius: 10px;
+  border: 1px solid #dee2e6;
+  padding: 10px 15px;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 3px rgba(13, 71, 161, 0.15);
+  border-color: var(--primary-color);
+}
+
+/* CLASE HERO PARA LA LANDING PAGE */
+.hero-bg {
+  min-height: 100vh;
+  padding-top: 80px;
+  
+  /* CAMBIO AQUÍ: Usamos la ruta local que empieza con / */
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/img/fondo-landing.jpg');
+  
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  color: white;
+}
